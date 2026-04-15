@@ -13,4 +13,4 @@ A minimal AVR assembly program for the ATmega32 microcontroller that demonstrate
 - Power supply (5V)
 - ISP programmer (e.g., USBasp, AVRISP)
 
-## Circuit Connection
+
